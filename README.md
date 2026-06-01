@@ -1,3 +1,2 @@
 # Algorithm-Practice-Cpp
-I don't wanna learn at all.
-I am always hoping someone can help me.
+记录自己的代码-码农之路
